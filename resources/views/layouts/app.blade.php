@@ -43,5 +43,10 @@
             <a href="#">About Fitcle</a> / <a href="#">Privacy Policy</a> / <a href="#">Contact Us</a>
         </div>
     </footer>
+
+    <a href="https://wa.me/{{ config('contact.whatsapp') }}?text={{ urlencode(config('contact.whatsapp_message')) }}" target="_blank" class="contact-btn">
+        Contact Us <i class="ph ph-whatsapp-logo" style="font-size: 1.2rem;"></i>
+    </a>
 </body>
+
 </html>

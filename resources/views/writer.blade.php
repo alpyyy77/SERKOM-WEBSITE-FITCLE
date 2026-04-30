@@ -41,7 +41,5 @@
     <p>Siapa sih yang tidak suka baca novel gratis? Fitcle jadi solusi web novel terbaik jika kamu ingin baca novel gratis. Sebagai web novel, GoodDreamer.id menyediakan segudang novel online dan pastinya novel gratis yang mudah diakses siapapun dan kapanpun. Langsung cari judul novel terbaik versimu lalu mulai baca novel online di Fitcle, yuk!</p>
 </div>
 
-<a href="#" class="contact-btn">
-    Contact Us <i class="ph ph-whatsapp-logo" style="font-size: 1.2rem;"></i>
-</a>
 @endsection
+
